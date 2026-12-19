@@ -1,0 +1,78 @@
+IPL MATCH ANALYZER — DEMO EXPECTED OUTPUT
+=========================================
+
+The following output is generated from the included 10-row demo dataset.
+It is test data created for demonstrating the program, NOT official IPL statistics.
+
+To run the demo, copy:
+    data/matches_demo.csv
+to:
+    data/matches.csv
+
+Then run:
+    python main.py
+
+STARTUP
+-------
+IPL Match Analyzer loaded successfully.
+Dataset contains 10 matches.
+
+OPTION 2 — TEAM PERFORMANCE
+---------------------------
+                       Team  Played  Won  Win %
+        Chennai Super Kings       4    2  50.00
+             Delhi Capitals       3    2  66.67
+             Mumbai Indians       4    2  50.00
+           Rajasthan Royals       2    2 100.00
+               Punjab Kings       3    1  33.33
+Royal Challengers Bangalore       2    1  50.00
+      Kolkata Knight Riders       2    0   0.00
+
+OPTION 3 — TOSS ANALYSIS
+------------------------
+Matches with a winner     : 10
+Toss winner won the match : 7
+Toss winner lost the match: 3
+Toss winner win percentage: 70.00%
+
+OPTION 4 — VENUE ANALYSIS
+-------------------------
+Example input: Wankhede Stadium
+
+Venue: Wankhede Stadium
+Matches with a winner and valid toss decision: 3
+Won batting first : 1 (33.33%)
+Won fielding first: 2 (66.67%)
+
+OPTION 5 — TOP PLAYER OF THE MATCH WINNERS
+------------------------------------------
+All 10 demo awards belong to different players, so each is listed with 1 award:
+Rohit Sharma, AB de Villiers, Ruturaj Gaikwad, Amit Mishra, Jos Buttler,
+Ravindra Jadeja, Suryakumar Yadav, David Warner, Sanju Samson, Shashank Singh.
+
+OPTION 6 — HEAD-TO-HEAD
+-----------------------
+Example input:
+First team: Mumbai Indians
+Second team: Chennai Super Kings
+
+Mumbai Indians vs Chennai Super Kings
+Matches played: 1
+Mumbai Indians won: 1
+Chennai Super Kings won: 0
+No result / no winner: 0
+
+OPTION 7 — SHOW CHARTS
+---------------------
+The program creates these chart image files in the charts folder:
+- team_wins_bar_chart.png
+- toss_result_pie_chart.png
+- matches_by_season_line_chart.png
+
+The sample chart images are included in the repository's charts folder.
+
+IMPORTANT FOR SUBMISSION
+-----------------------
+Replace the demo file with the actual Kaggle matches.csv before presenting
+the project as an analysis of historical IPL results. The real figures depend
+on the downloaded dataset version and its seasons/columns.
